@@ -63,3 +63,12 @@ The full project report is available in this repository: [project-report.docx](p
 - **IoT integration** — remote monitoring and control over the internet (for example with ESP8266/ESP32 or Arduino IoT Cloud).
 - **RFID access** — card-based entry in place of, or alongside, the password system.
 - Mobile app control, voice assistants and energy-usage analytics.
+
+## Code and Circuit
+
+- **Arduino sketch:** [home_automation.ino](home_automation.ino)
+- **Circuit diagram:** [circuit.png](circuit.png)
+
+![Home automation circuit](circuit.png)
+
+
