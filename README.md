@@ -58,6 +58,39 @@ The full project report is available in this repository: [project-report.docx](p
 - Secure access control for rooms and cabinets.
 - Automatic fan/ventilation control based on room temperature.
 
+## Tech Stack
+
+- Arduino UNO
+- C / Arduino sketch (`home_automation.ino`)
+- HC-SR04 ultrasonic sensor, LM35 temperature sensor, DC motor and LEDs
+- Tinkercad (circuit simulation)
+
+## Download and Run
+
+Clone the repository, or download it as a ZIP (**Code → Download ZIP**) and unzip it:
+
+```bash
+git clone https://github.com/hrudhaylade/home-automation-arduino.git
+```
+
+Open `home_automation.ino` in the Arduino IDE and upload it to an Arduino UNO wired as shown in `circuit.png`, or run the Tinkercad simulation linked above.
+
+## How to Use
+
+
+1. Enter the password (up to 3 attempts) to gain access.
+2. Move within 30 cm of the HC-SR04 sensor to switch the lighting on automatically.
+3. Change the LM35 temperature reading to see the motor speed adjust via PWM.
+
+## Project Structure
+
+```text
+README.md            # This file
+home_automation.ino  # Arduino sketch
+circuit.png          # Circuit diagram
+project-report.docx  # Project report
+```
+
 ## Future Scope
 
 - **IoT integration** — remote monitoring and control over the internet (for example with ESP8266/ESP32 or Arduino IoT Cloud).
@@ -70,5 +103,3 @@ The full project report is available in this repository: [project-report.docx](p
 - **Circuit diagram:** [circuit.png](circuit.png)
 
 ![Home automation circuit](circuit.png)
-
-
